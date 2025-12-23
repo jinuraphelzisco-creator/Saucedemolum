@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="14" passed="14" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-16T12:22:36 IST" name="Suite" finished-at="2025-12-16T12:22:53 IST" duration-ms="17407">
+    <groups>
+    </groups>
+    <test started-at="2025-12-16T12:22:36 IST" name="Test" finished-at="2025-12-16T12:22:53 IST" duration-ms="17407">
+      <class name="Testpage.Checkouttest">
+        <test-method is-config="true" signature="object()[pri:0, instance:Testpage.Checkouttest@7c6908d7]" started-at="2025-12-16T12:22:52 IST" name="object" finished-at="2025-12-16T12:22:52 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- object -->
+        <test-method signature="chkouttextver()[pri:10, instance:Testpage.Checkouttest@7c6908d7]" started-at="2025-12-16T12:22:52 IST" name="chkouttextver" finished-at="2025-12-16T12:22:52 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- chkouttextver -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:Testpage.Checkouttest@7c6908d7]" started-at="2025-12-16T12:22:52 IST" name="browserclose" finished-at="2025-12-16T12:22:52 IST" duration-ms="78" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=chkouttextver status=SUCCESS method=Checkouttest.chkouttextver()[pri:10, instance:Testpage.Checkouttest@7c6908d7] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method signature="chkoutform()[pri:11, instance:Testpage.Checkouttest@7c6908d7]" started-at="2025-12-16T12:22:52 IST" name="chkoutform" finished-at="2025-12-16T12:22:52 IST" duration-ms="142" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- chkoutform -->
+        <test-method is-config="true" signature="object()[pri:0, instance:Testpage.Checkouttest@7c6908d7]" started-at="2025-12-16T12:22:52 IST" name="object" finished-at="2025-12-16T12:22:52 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- object -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:Testpage.Checkouttest@7c6908d7]" started-at="2025-12-16T12:22:52 IST" name="browserclose" finished-at="2025-12-16T12:22:52 IST" duration-ms="77" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=chkoutform status=SUCCESS method=Checkouttest.chkoutform()[pri:11, instance:Testpage.Checkouttest@7c6908d7] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method signature="checkoutclk()[pri:12, instance:Testpage.Checkouttest@7c6908d7]" started-at="2025-12-16T12:22:52 IST" name="checkoutclk" finished-at="2025-12-16T12:22:52 IST" duration-ms="58" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkoutclk -->
+        <test-method is-config="true" signature="object()[pri:0, instance:Testpage.Checkouttest@7c6908d7]" started-at="2025-12-16T12:22:52 IST" name="object" finished-at="2025-12-16T12:22:52 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- object -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:Testpage.Checkouttest@7c6908d7]" started-at="2025-12-16T12:22:52 IST" name="browserclose" finished-at="2025-12-16T12:22:53 IST" duration-ms="89" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=checkoutclk status=SUCCESS method=Checkouttest.checkoutclk()[pri:12, instance:Testpage.Checkouttest@7c6908d7] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="object()[pri:0, instance:Testpage.Checkouttest@7c6908d7]" started-at="2025-12-16T12:22:53 IST" name="object" finished-at="2025-12-16T12:22:53 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- object -->
+        <test-method signature="cartfinishclick()[pri:13, instance:Testpage.Checkouttest@7c6908d7]" started-at="2025-12-16T12:22:53 IST" name="cartfinishclick" finished-at="2025-12-16T12:22:53 IST" duration-ms="49" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cartfinishclick -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:Testpage.Checkouttest@7c6908d7]" started-at="2025-12-16T12:22:53 IST" name="browserclose" finished-at="2025-12-16T12:22:53 IST" duration-ms="89" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=cartfinishclick status=SUCCESS method=Checkouttest.cartfinishclick()[pri:13, instance:Testpage.Checkouttest@7c6908d7] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method signature="backhomeclick()[pri:14, instance:Testpage.Checkouttest@7c6908d7]" started-at="2025-12-16T12:22:53 IST" name="backhomeclick" finished-at="2025-12-16T12:22:53 IST" duration-ms="52" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- backhomeclick -->
+        <test-method is-config="true" signature="object()[pri:0, instance:Testpage.Checkouttest@7c6908d7]" started-at="2025-12-16T12:22:53 IST" name="object" finished-at="2025-12-16T12:22:53 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- object -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:Testpage.Checkouttest@7c6908d7]" started-at="2025-12-16T12:22:53 IST" name="browserclose" finished-at="2025-12-16T12:22:53 IST" duration-ms="140" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=backhomeclick status=SUCCESS method=Checkouttest.backhomeclick()[pri:14, instance:Testpage.Checkouttest@7c6908d7] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+      </class> <!-- Testpage.Checkouttest -->
+      <class name="Testpage.Carttest">
+        <test-method is-config="true" signature="object()[pri:0, instance:Testpage.Carttest@198b6731]" started-at="2025-12-16T12:22:52 IST" name="object" finished-at="2025-12-16T12:22:52 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- object -->
+        <test-method signature="Saucecartclick()[pri:7, instance:Testpage.Carttest@198b6731]" started-at="2025-12-16T12:22:52 IST" name="Saucecartclick" finished-at="2025-12-16T12:22:52 IST" duration-ms="61" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Saucecartclick -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:Testpage.Carttest@198b6731]" started-at="2025-12-16T12:22:52 IST" name="browserclose" finished-at="2025-12-16T12:22:52 IST" duration-ms="99" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Saucecartclick status=SUCCESS method=Carttest.Saucecartclick()[pri:7, instance:Testpage.Carttest@198b6731] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="object()[pri:0, instance:Testpage.Carttest@198b6731]" started-at="2025-12-16T12:22:52 IST" name="object" finished-at="2025-12-16T12:22:52 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- object -->
+        <test-method signature="carttextverification()[pri:8, instance:Testpage.Carttest@198b6731]" started-at="2025-12-16T12:22:52 IST" name="carttextverification" finished-at="2025-12-16T12:22:52 IST" duration-ms="15" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- carttextverification -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:Testpage.Carttest@198b6731]" started-at="2025-12-16T12:22:52 IST" name="browserclose" finished-at="2025-12-16T12:22:52 IST" duration-ms="88" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=carttextverification status=SUCCESS method=Carttest.carttextverification()[pri:8, instance:Testpage.Carttest@198b6731] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="object()[pri:0, instance:Testpage.Carttest@198b6731]" started-at="2025-12-16T12:22:52 IST" name="object" finished-at="2025-12-16T12:22:52 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- object -->
+        <test-method signature="cartcheckoutver()[pri:9, instance:Testpage.Carttest@198b6731]" started-at="2025-12-16T12:22:52 IST" name="cartcheckoutver" finished-at="2025-12-16T12:22:52 IST" duration-ms="51" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cartcheckoutver -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:Testpage.Carttest@198b6731]" started-at="2025-12-16T12:22:52 IST" name="browserclose" finished-at="2025-12-16T12:22:52 IST" duration-ms="84" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=cartcheckoutver status=SUCCESS method=Carttest.cartcheckoutver()[pri:9, instance:Testpage.Carttest@198b6731] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+      </class> <!-- Testpage.Carttest -->
+      <class name="Testpage.Hometest">
+        <test-method is-config="true" signature="object()[pri:0, instance:Testpage.Hometest@3857f613]" started-at="2025-12-16T12:22:45 IST" name="object" finished-at="2025-12-16T12:22:45 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- object -->
+        <test-method signature="swagdropdown()[pri:3, instance:Testpage.Hometest@3857f613]" started-at="2025-12-16T12:22:45 IST" name="swagdropdown" finished-at="2025-12-16T12:22:45 IST" duration-ms="133" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- swagdropdown -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:Testpage.Hometest@3857f613]" started-at="2025-12-16T12:22:45 IST" name="browserclose" finished-at="2025-12-16T12:22:45 IST" duration-ms="132" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=swagdropdown status=SUCCESS method=Hometest.swagdropdown()[pri:3, instance:Testpage.Hometest@3857f613] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method signature="swagtextpre()[pri:4, instance:Testpage.Hometest@3857f613]" started-at="2025-12-16T12:22:45 IST" name="swagtextpre" finished-at="2025-12-16T12:22:45 IST" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- swagtextpre -->
+        <test-method is-config="true" signature="object()[pri:0, instance:Testpage.Hometest@3857f613]" started-at="2025-12-16T12:22:45 IST" name="object" finished-at="2025-12-16T12:22:45 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- object -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:Testpage.Hometest@3857f613]" started-at="2025-12-16T12:22:45 IST" name="browserclose" finished-at="2025-12-16T12:22:45 IST" duration-ms="122" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=swagtextpre status=SUCCESS method=Hometest.swagtextpre()[pri:4, instance:Testpage.Hometest@3857f613] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method signature="titleverification()[pri:5, instance:Testpage.Hometest@3857f613]" started-at="2025-12-16T12:22:45 IST" name="titleverification" finished-at="2025-12-16T12:22:45 IST" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- titleverification -->
+        <test-method is-config="true" signature="object()[pri:0, instance:Testpage.Hometest@3857f613]" started-at="2025-12-16T12:22:45 IST" name="object" finished-at="2025-12-16T12:22:45 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- object -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:Testpage.Hometest@3857f613]" started-at="2025-12-16T12:22:45 IST" name="browserclose" finished-at="2025-12-16T12:22:45 IST" duration-ms="134" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=titleverification status=SUCCESS method=Hometest.titleverification()[pri:5, instance:Testpage.Hometest@3857f613] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="object()[pri:0, instance:Testpage.Hometest@3857f613]" started-at="2025-12-16T12:22:45 IST" name="object" finished-at="2025-12-16T12:22:45 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- object -->
+        <test-method signature="carttest()[pri:6, instance:Testpage.Hometest@3857f613]" started-at="2025-12-16T12:22:45 IST" name="carttest" finished-at="2025-12-16T12:22:52 IST" duration-ms="6341" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- carttest -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:Testpage.Hometest@3857f613]" started-at="2025-12-16T12:22:52 IST" name="browserclose" finished-at="2025-12-16T12:22:52 IST" duration-ms="162" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=carttest status=SUCCESS method=Hometest.carttest()[pri:6, instance:Testpage.Hometest@3857f613] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+      </class> <!-- Testpage.Hometest -->
+      <class name="Testpage.Logintest">
+        <test-method is-config="true" signature="open()[pri:0, instance:Testpage.Logintest@62ddbd7e]" started-at="2025-12-16T12:22:36 IST" name="open" finished-at="2025-12-16T12:22:42 IST" duration-ms="5795" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- open -->
+        <test-method is-config="true" signature="object()[pri:0, instance:Testpage.Logintest@62ddbd7e]" started-at="2025-12-16T12:22:42 IST" name="object" finished-at="2025-12-16T12:22:42 IST" duration-ms="42" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- object -->
+        <test-method signature="saulog()[pri:1, instance:Testpage.Logintest@62ddbd7e]" started-at="2025-12-16T12:22:42 IST" name="saulog" finished-at="2025-12-16T12:22:44 IST" duration-ms="2401" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- saulog -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:Testpage.Logintest@62ddbd7e]" started-at="2025-12-16T12:22:44 IST" name="browserclose" finished-at="2025-12-16T12:22:44 IST" duration-ms="214" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=saulog status=SUCCESS method=Logintest.saulog()[pri:1, instance:Testpage.Logintest@62ddbd7e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method signature="logverification()[pri:2, instance:Testpage.Logintest@62ddbd7e]" started-at="2025-12-16T12:22:44 IST" name="logverification" finished-at="2025-12-16T12:22:44 IST" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logverification -->
+        <test-method is-config="true" signature="object()[pri:0, instance:Testpage.Logintest@62ddbd7e]" started-at="2025-12-16T12:22:44 IST" name="object" finished-at="2025-12-16T12:22:44 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- object -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:Testpage.Logintest@62ddbd7e]" started-at="2025-12-16T12:22:44 IST" name="browserclose" finished-at="2025-12-16T12:22:45 IST" duration-ms="131" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=logverification status=SUCCESS method=Logintest.logverification()[pri:2, instance:Testpage.Logintest@62ddbd7e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="close()[pri:0, instance:Testpage.Logintest@62ddbd7e]" started-at="2025-12-16T12:22:53 IST" name="close" finished-at="2025-12-16T12:22:53 IST" duration-ms="479" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- Testpage.Logintest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
